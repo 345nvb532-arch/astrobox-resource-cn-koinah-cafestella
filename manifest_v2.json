@@ -7,7 +7,9 @@
     "preview": [
       "media/preview_1_story.jpg",
       "media/preview_2_effects.jpg",
-      "media/preview_3_system.jpg"
+      "media/preview_3_system.jpg",
+      "media/preview_sim_1_home.jpg",
+      "media/preview_sim_2_menu.jpg"
     ],
     "icon": "media/icon_192.png",
     "cover": "media/cover_1200x800.jpg",
