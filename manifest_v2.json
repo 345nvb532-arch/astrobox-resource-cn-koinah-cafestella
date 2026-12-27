@@ -23,9 +23,54 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.16.56",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.16.56.rpk",
-      "versionCode": 199
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmrw5": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmrw5xring": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmrw6": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmb10": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmb10nfc": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmb10p": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmb11": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmb11nfc": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
+    },
+    "xmb9": {
+      "version": "1.16.58",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.16.58.rpk",
+      "versionCode": 201
     }
   },
   "ext": {}
