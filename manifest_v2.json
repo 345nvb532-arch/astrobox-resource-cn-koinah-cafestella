@@ -9,7 +9,10 @@
       "media/preview_2_effects.jpg",
       "media/preview_3_system.jpg",
       "media/preview_sim_1_home.jpg",
-      "media/preview_sim_2_menu.jpg"
+      "media/preview_sim_2_menu.jpg",
+      "media/preview_sim_3_story.jpg",
+      "media/preview_sim_4_anotherview.jpg",
+      "media/preview_sim_5_capsule.jpg"
     ],
     "icon": "media/icon_192.png",
     "cover": "media/cover_1200x800_v6.jpg",
@@ -73,5 +76,14 @@
       "versionCode": 208
     }
   },
-  "ext": {}
+  "ext": {
+    "bundledResources": {
+      "recommended": [
+        {
+          "type": "plugin",
+          "id": "星光咖啡馆导入器（KoiNah二改）"
+        }
+      ]
+    }
+  }
 }
