@@ -26,10 +26,14 @@
   "links": [],
   "downloads": {
     "xmb9p": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -41,10 +45,14 @@
       ]
     },
     "xmrw5": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -56,10 +64,14 @@
       ]
     },
     "xmrw5xring": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -71,10 +83,14 @@
       ]
     },
     "xmrw6": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -86,10 +102,14 @@
       ]
     },
     "xmb10": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -101,10 +121,14 @@
       ]
     },
     "xmb10nfc": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -116,10 +140,14 @@
       ]
     },
     "xmb10p": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -131,10 +159,14 @@
       ]
     },
     "xmb11": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -146,10 +178,14 @@
       ]
     },
     "xmb11nfc": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
@@ -161,10 +197,14 @@
       ]
     },
     "xmb9": {
-      "version": "1.17.7",
-      "file_name": "downloads/cn.koinah.cafestella.release.1.17.7.rpk",
-      "versionCode": 224,
+      "version": "1.17.12",
+      "file_name": "downloads/cn.koinah.cafestella.release.1.17.12.rpk",
+      "versionCode": 229,
       "updatelogs": [
+        {
+          "version": "1.17.12",
+          "content": "更新至 1.17.12：卷帘菜单边下滑边展开、过渡动画加强、选项页与全包黑粉残留改奶油新 UI、设置整页滚动、导入器奶油 UI 同步更新。"
+        },
         {
           "version": "1.17.7",
           "content": "更新至 1.17.7：UI 大改——奶油咖啡馆结构、卷帘单列菜单、按键展开动画、图集提速、存档修复。"
